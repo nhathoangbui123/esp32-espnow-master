@@ -21,8 +21,7 @@
 
 #include "espnow_basic_config.h"
 
-#define SSID                "NhatHoang"
-#define PASS                "01217818548"
+#include "secrets.h"
 
 #define MY_ESPNOW_WIFI_MODE WIFI_MODE_STA
 #define MY_ESPNOW_WIFI_IF   ESP_IF_WIFI_STA
